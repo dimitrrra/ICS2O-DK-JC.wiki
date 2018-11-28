@@ -13,12 +13,14 @@ We are using the:
 
 Group members:
 - Jaden
-- Decrabis
+- Dimi
 
 Class it was for:
 - ICS2O
 
 Purpose of the game:
--
--
+- Find the key in the maze using the arrow keys which leads you to the next level (harder)
+- On the last level, find 4 keys to find the boss.
+- To beat the boss, solve 4 math problems correctly.
+
 
